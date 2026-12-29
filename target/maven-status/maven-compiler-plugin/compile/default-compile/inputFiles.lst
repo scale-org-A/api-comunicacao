@@ -1,0 +1,16 @@
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\api\ComunicacaoController.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\api\ComunicacaoControllerImpl.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\api\GlobalExceptionHandler.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\business\dto\ComunicacaoInDTO.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\business\dto\ComunicacaoOutDTO.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\business\mapper\ComunicacaoMapper.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\business\service\ComunicacaoService.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\ComunicacaoApiApplication.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\client\NotificacaoClient.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\config\DocConfig.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\entities\ComunicacaoEntity.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\enums\StatusEnvioEnum.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\expcetion\BadRequestException.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\expcetion\ConflictException.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\expcetion\NotFoundException.java
+C:\Users\Mello\IdeaProjects\agendador-tarefas\api-comunicacao\src\main\java\com\luizalebs\comunicacao_api\infraestructure\repositories\ComunicacaoRepository.java
